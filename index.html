@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HBD Bunga Alzahra Veilani! ✨</title>
+    <meta name="description" content="Ruang digital spesial untuk merayakan hari kelahiran Bunga Alzahra Veilani. Penuh dengan cinta, cerita, dan ucapan hangat.">
+    
+    <style>
+        /* --- COLOR SYSTEM & VARIABLES --- */
+        :root {
+            --primary-light: #FFF0F5;
+            --primary: #FF69B4;
+            --primary-dark: #FF1493;
+            --accent: #FFB6C1;
+            --text-dark: #4A4A4A;
+            --text-light: #8A8A8A;
+            --white: #FFFFFF;
+            --font-display: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        /* --- BASE RESET & STYLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-display);
+            color: var(--text-dark);
+            background-color: var(--primary-light);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '🌸';
+            display: block;
+            font-size: 1.2rem;
+            margin-top: 5px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-light);
+            margin-bottom: 50px;
+            font-size: 1.1rem;
+        }
+
+        /* --- BUTTONS & MICRO-INTERACTIONS --- */
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            box-shadow: 0 8px 20px rgba(255, 105, 180, 0.3);
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            transform: translateY(-5px) scale(1.03);
+            box-shadow: 0 12px 25px rgba(255, 105, 180, 0.5);
+        }
+
+        /* --- FLOATING BALLOONS BACKGROUND ANIMATION --- */
+        .balloon-bg {
+            position: absolute;
+            font-size: 2rem;
+            animation: floatUp 8s infinite linear;
+            opacity: 0.6;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.6; }
+            90% { opacity: 0.6; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+
+        /* --- 1. HERO SECTION --- */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            background: radial-gradient(circle at center, var(--white) 0%, var(--primary-light) 100%);
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            max-width: 800px;
+            animation: fadeIn 1.2s ease-out;
+        }
+
+        .hero-badge {
+            background-color: rgba(255, 182, 193, 0.4);
+            color: var(--primary-dark);
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            color: var(--primary-dark);
+            line-height: 1.2;
+            margin-bottom: 20px;
+            font-weight: 800;
+            text-shadow: 2px 2px 0px rgba(255, 255, 255, 0.8);
+        }
+
+        .hero h1 span {
+            color: var(--text-dark);
+            display: block;
+            font-size: 2.5rem;
+            font-weight: 400;
+            margin-top: 10px;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: var(--text-dark);
+            margin-bottom: 35px;
+            font-weight: 300;
+        }
+
+        /* --- 2. ABOUT / STORY SECTION --- */
+        .about {
+            background-color: var(--white);
+        }
+
+        .about-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-visual {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        .avatar-frame {
+            width: 320px;
+            height: 320px;
+            border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+            background: linear-gradient(45deg, var(--accent), var(--primary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 20px 40px rgba(255, 105, 180, 0.25);
+            animation: morphing 8s infinite ease-in-out;
+            overflow: hidden;
+            position: relative;
+            border: 4px solid var(--white);
+        }
+
+        .avatar-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .avatar-placeholder {
+            font-size: 6rem;
+            z-index: 1;
+        }
+
+        @keyframes morphing {
+            0% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+            50% { border-radius: 60% 40% 30% 70% / 50% 60% 40% 65%; }
+            100% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+        }
+
+        .about-text h3 {
+            font-size: 2rem;
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        /* --- 3. PHOTO GALLERY SECTION --- */
+        .gallery {
+            background-color: var(--white);
+            border-top: 1px dashed var(--accent);
+        }
+
+        .grid-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .gallery-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            border: 1px solid var(--primary-light);
+        }
+
+        .gallery-card:hover {
+            transform: scale(1.03) translateY(-5px);
+            box-shadow: 0 15px 35px rgba(255, 105, 180, 0.2);
+        }
+
+        .gallery-img-container {
+            width: 100%;
+            height: 300px;
+            background-color: var(--primary-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .gallery-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .gallery-img-placeholder {
+            font-size: 4rem;
+            position: absolute;
+        }
+
+        .gallery-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .gallery-info h4 {
+            color: var(--primary-dark);
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        .gallery-info p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        /* --- 4. SERVICES / PRODUCTS (CHAPTERS OF LIFE) --- */
+        .services {
+            background-color: var(--primary-light);
+        }
+
+        .grid-services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(255, 105, 180, 0.15);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .service-card h4 {
+            font-size: 1.4rem;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+        }
+
+        /* --- 5. TESTIMONIALS / WISHES --- */
+        .testimonials {
+            background: var(--white);
+        }
+
+        .testimonial-slider {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: var(--primary-light);
+            padding: 35px;
+            border-radius: 20px;
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: "“";
+            font-size: 5rem;
+            color: var(--accent);
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            line-height: 1;
+            font-family: serif;
+            opacity: 0.5;
+        }
+
+        .testimonial-text {
+            position: relative;
+            z-index: 2;
+            font-style: italic;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+        }
+
+        .testimonial-meta {
+            font-weight: 600;
+            color: var(--primary-dark);
+            font-size: 0.95rem;
+        }
+
+        /* --- CONTROLLER TOMBOL AUDIO MANUAL (OPSIONAL) --- */
+        .audio-control {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 999;
+            background: var(--white);
+            border: 2px solid var(--accent);
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .audio-control:hover {
+            transform: scale(1.1);
+        }
+
+        /* --- 7. FOOTER --- */
+        footer {
+            background: linear-gradient(135deg, var(--text-dark), #2c2c2c);
+            color: var(--white);
+            padding: 60px 0 20px 0;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+
+        .footer-nav {
+            margin-bottom: 30px;
+        }
+
+        .footer-nav a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            margin: 0 15px;
+            transition: var(--transition);
+            font-size: 0.95rem;
+        }
+
+        .footer-nav a:hover {
+            color: var(--primary);
+        }
+
+        .footer-divider {
+            height: 1px;
+            background: rgba(255,255,255,0.1);
+            margin-bottom: 20px;
+        }
+
+        .footer-copyright {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.4);
+        }
+
+        /* --- INTERACTIVE CONFETTI & POPUP EFFECT --- */
+        #celebration-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(255, 240, 245, 0.95);
+            z-index: 10000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.5s ease;
+        }
+
+        #celebration-overlay.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .box-gift {
+            font-size: 6rem;
+            cursor: pointer;
+            animation: bounce 1.5s infinite;
+            transition: var(--transition);
+        }
+
+        .box-gift:hover {
+            transform: scale(1.2);
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        /* --- RESPONSIVE BREAKPOINTS (MOBILE FIRST) --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero h1 span { font-size: 1.8rem; }
+            .about-wrapper { grid-template-columns: 1fr; text-align: center; }
+            .avatar-frame { width: 240px; height: 240px; margin: 0 auto; }
+            .section-title { font-size: 2rem; }
+            .btn { width: 100%; text-align: center; margin-bottom: 15px; }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 0. SURPRISE GATEWAY OVERLAY -->
+    <div id="celebration-overlay">
+        <div class="box-gift" onclick="openSurprise()">🎁</div>
+        <h2 style="color: var(--primary-dark); margin-top: 20px; text-align: center; padding: 0 20px;">Ada kiriman paket misterius untuk Bunga! <br><span style="font-size: 1rem; font-weight: normal; color: var(--text-dark);">Klik paketnya untuk membuka</span></h2>
+    </div>
+
+    <!-- BACKGROUND FLOATING BALLOONS -->
+    <div class="balloon-bg" style="left: 10%; animation-delay: 0s;">🎈</div>
+    <div class="balloon-bg" style="left: 30%; animation-delay: 3s;">🌸</div>
+    <div class="balloon-bg" style="left: 70%; animation-delay: 1.5s;">✨</div>
+    <div class="balloon-bg" style="left: 85%; animation-delay: 4.5s;">🎉</div>
+
+    <!-- TOMBOL KONTROL AUDIO (PLAY/PAUSE MANUAL) -->
+    <div class="audio-control" id="audioBtn" onclick="toggleAudio()">🎵</div>
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-badge">Special Day Edition</span>
+            <h1>Happy Birthday<br><span>Bunga Alzahra Veilani</span></h1>
+            <p>Selamat menempuh usia baru yang penuh dengan keindahan, tawa, dan impian yang mekar sempurna. Lembaran baru yang luar biasa menantimu!</p>
+            <div>
+                <a href="#story" class="btn">Mulai Jelajahi 🌸</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ABOUT / STORY BRAND SECTION -->
+    <section class="about" id="story">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-visual">
+                    <div class="avatar-frame">
+                        <span class="avatar-placeholder"></span>
+                        <!-- Ganti "profile.jpg" dengan file foto asli Anda -->
+                        <img src="beranda.jpeg" alt="Bunga Alzahra Veilani" onerror="this.style.display='none';">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span style="color: var(--primary); font-weight: 600; text-transform: uppercase;">The Essence of Bunga</span>
+                    <h3>Gadis Di Balik Nama Indah</h3>
+                    <p>Seperti arti namanya, <strong>Bunga Alzahra Veilani</strong> melambangkan keindahan yang mekar berseri dengan keanggunan yang meneduhkan. Hari ini bukan sekadar pergantian angka, melainkan perayaan atas segala kebaikan, kerja keras, dan senyuman yang telah ia bagikan ke dunia.</p>
+                    <p>aku membuat website ini dengan penuh cinta dan harapan , biar kamu tau perjuangan aku, kalo aku bener bener sayang sama kamu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PHOTO GALLERY SECTION -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Memories & Moments</h2>
+            <p class="section-subtitle">Kumpulan foto spesiall yang fadil punya</p>
+            
+            <div class="grid-gallery">
+                <!-- Foto 1 -->
+                <div class="gallery-card">
+                    <div class="gallery-container">
+                        <div class="gallery-img-container">
+                            <span class="gallery-img-placeholder"></span>
+                            <!-- Ganti "foto1.jpg" dengan file foto kamu -->
+                            <img src="first.jpeg" alt="Momen Terbaik 1" onerror="this.style.display='none';">
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Cyraa Mirror Love</h4>
+                        <p>ini adalah foto kamu yang buat aku jatuh cinta pada pandangan pertama.</p>
+                    </div>
+                </div>
+                
+                <!-- Foto 2 -->
+                <div class="gallery-card">
+                    <div class="gallery-container">
+                        <div class="gallery-img-container">
+                            <span class="gallery-img-placeholder"></span>
+                            <!-- Ganti "foto2.jpg" dengan file foto kamu -->
+                            <img src="kuliah.jpeg" alt="Momen Terbaik 2" onerror="this.style.display='none';">
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Cyraa Kuliah</h4>
+                        <p>ini adalah foto yang spesial di mana kamu belajar untuk masa depan</p>
+                    </div>
+                </div>
+
+                <!-- Foto 3 -->
+                <div class="gallery-card">
+                    <div class="gallery-container">
+                        <div class="gallery-img-container">
+                            <span class="gallery-img-placeholder"></span>
+                            <!-- Ganti "foto3.jpg" dengan file foto kamu -->
+                            <img src="rusia.jpg.jpeg" alt="Momen Terbaik 3" onerror="this.style.display='none';">
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h4>Cyraa Lucuuk</h4>
+                        <p>salah satu foto terindah yang akuu punya</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SERVICES / PRODUCTS (CHAPTERS OF LIFE) -->
+    <section class="services" id="chapters">
+        <div class="container">
+            <h2 class="section-title">Wishlist & Chapters</h2>
+            <p class="section-subtitle">Tiga pilar kebahagiaan yang didedikasikan penuh untuk tahun ini</p>
+            
+            <div class="grid-services">
+                <div class="service-card">
+                    <span class="service-icon">🌱</span>
+                    <h4>Personal Growth</h4>
+                    <p>disini aku mau ngasih tau jadilah orang yang mempunyai percaya diri tinggi sayang, jangan malu ,sering seringlah bergaul dengan orang oke.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">💖</span>
+                    <h4>Self Love & Joy</h4>
+                    <p>hargain setiap pencapaian kecil maupun besar, sayangi diri kamu ,jangan sering sering makan atau minum yang aneh aneh ,aku ngelarang bukan berarti aku gak sayang , justru aku sayang kamu banget.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">🚀</span>
+                    <h4>Future Dreams</h4>
+                    <p>terus berjuang demi masa depan yang kamu impiin ,jangan pernah iri dengan rezeki orang lain , tuhan sudah membuat kita mempunyai porsi masing masing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. TESTIMONIALS / SOCIAL PROOF -->
+    <section class="testimonials" id="wishes">
+        <div class="container">
+            <h2 class="section-title">Words From Safe Place</h2>
+            <p class="section-subtitle">Apa kata mereka yang beruntung memilikimu di dalam hidup mereka</p>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">"Bunga itu tipe orang yang kalau tersenyum, seisi ruangan ikutan kerasa energinya. Selamat ulang tahun, ya! Tetap jadi jiwa yang hangat dan terus bersinar."</div>
+                    <div class="testimonial-meta">— kesayanganmu</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">"cyraa itu kalo main bot banget , sukanya misah misah kalo di kasih tau ngeyel , jarang banget dengerin apa kata aku , tapi meskipun begitu aku tetap sayang dia , maaf ya kalo aku sering kasar di epep"</div>
+                    <div class="testimonial-meta">— Ell </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">"Melihat progress hidupmu dari tahun ke tahun selalu menginspirasi. Teruslah mekar dengan caramu sendiri yang paling estetik!"</div>
+                    <div class="testimonial-meta">— fadil</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER COMPLETE -->
+    <footer>
+        <div class="container" style="padding: 0 0 20px 0;">
+            <div class="footer-logo">🌺 Bunga Alzahra Veilani</div>
+            <p style="color: rgba(255,255,255,0.5); font-weight: 300; margin-bottom: 25px;">Halaman ini dibuat dengan penuh cinta khusus untuk merayakan hari lahir sosok yang luar biasa.</p>
+            <div class="footer-nav">
+                <a href="#home">Home</a>
+                <a href="#story">Story</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#chapters">Chapters</a>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-copyright">
+                &copy; 2026 Crafted specifically for Bunga Alzahra Veilani. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- TAG AUDIO - MASUKKAN FILE LAGU DI SINI -->
+    <audio id="bgMusic" src="perfect.mp3" loop></audio>
+
+    <!-- --- JAVASCRIPT --- -->
+    <script>
+        const music = document.getElementById('bgMusic');
+        const audioBtn = document.getElementById('audioBtn');
+
+        // 1. Overlay Surprise Logic + Play Music
+        function openSurprise() {
+            const overlay = document.getElementById('celebration-overlay');
+            overlay.style.opacity = '0';
+            
+            // Putar lagu saat user klik buka kado
+            music.play().then(() => {
+                audioBtn.textContent = "⏸️";
+            }).catch(err => {
+                console.log("Audio autoplay diblokir oleh sistem browser:", err);
+            });
+
+            setTimeout(() => {
+                overlay.style.display = 'none';
+                triggerConfettiEffect();
+            }, 500);
+        }
+
+        function triggerConfettiEffect() {
+            alert("✨ SURPRISE! Selamat Ulang Tahun Bunga Alzahra Veilani! ✨\nSelamat menikmati halaman website spesial khusus buat kamu hari ini.");
+        }
+
+        // 2. Fungsi Tombol Kontrol Audio Manual
+        function toggleAudio() {
+            if (music.paused) {
+                music.play();
+                audioBtn.textContent = "⏸️";
+            } else {
+                music.pause();
+                audioBtn.textContent = "🎵";
+            }
+        }
+
+        // 3. Subtle Smooth Scroll Animation
+        const observerOptions = { root: null, threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            if(section.id !== 'home') {
+                section.style.opacity = '0.9';
+                section.style.transition = 'all 0.8s ease-out';
+            }
+        });
+    </script>
+</body>
+</html>
